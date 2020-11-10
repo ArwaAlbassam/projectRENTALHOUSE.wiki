@@ -1,5 +1,3 @@
 # Welcome to our wiki
-Our project is for "Rental House mangement System"
-it will help the user to mange Their Rental House business 
-
+Our project is for the "Rental House management System"; it will help the user to manage Their Rental House business.
 
