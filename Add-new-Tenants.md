@@ -9,11 +9,11 @@ The user can add new Tenants or Modify or Browse or delete the data from the dat
 
 When the user click Checkout this page Appear:
 
-https://github.com/ArwaAlbassam/projectRENTALHOUSE/blob/main/checkout.PNG
 
+![](https://github.com/ArwaAlbassam/projectRENTALHOUSE/blob/main/checkout.PNG)
 
 
 When the user clicks to print, the bill will be printed:
 
 
-https://github.com/ArwaAlbassam/projectRENTALHOUSE/blob/main/print.PNG
+![](https://github.com/ArwaAlbassam/projectRENTALHOUSE/blob/main/print.PNG)
